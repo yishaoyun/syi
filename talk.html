@@ -1,32 +1,96 @@
-<HTML>
+
+<!DOCTYPE html>
+<html lang="en">
 
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Selected Talks - Shaoyun Yi (易少云)</title>
+
+<!-- MathJax -->
 <script>
-    MathJax = {
-      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] },
-      svg: { fontCache: 'global' }
-    }; 
-  </script>
-  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
-<title>Selected Talks</title>
+window.MathJax = {
+  tex: {
+    inlineMath: [['$', '$'], ['\\(', '\\)']]
+  },
+  svg: {
+    fontCache: 'global'
+  }
+};
+</script>
+
+<script id="MathJax-script" async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+</script>
+
+<link rel="stylesheet" href="homepage.css">
+<script src="homepage.js" defer></script>
 </head>
 
-<BODY BGCOLOR=#FFFFFF>
-<div id="container">
-<div id="ucb">
-<div style="width: 1425px;" id="wrapper">
-<div id="nav">
+<body>
 
-<div class="page_top">
-&nbsp&nbsp <a href="index.html" style="text-decoration: none"><b>Homepage</b></a>
+<div id="main">
+
+<!-- ================================================== -->
+<!-- Personal Information -->
+<!-- ================================================== -->
+
+<div class="profile">
+
+  <div class="profile-picture">
+    <img src="Shaoyun.jpg" alt="Shaoyun Yi">
+  </div>
+
+  <div class="profile-info">
+
+    <div class="profile-name">
+      Shaoyun Yi
+      (<a href="https://math.xmu.edu.cn/info/1083/17409.htm"
+          style="text-decoration: none;">易少云</a>)
+    </div>
+
+    <div class="profile-address">
+      <p>Xiamen University</p>
+      <p>School of Mathematical Sciences</p>
+      <p>Xiamen, Fujian 361005, China</p>
+    </div>
+
+    <p>E-mail: yishaoyun926@xmu.edu.cn</p>
+    <p>Office: B515</p>
+
+  </div>
 </div>
 
-<div id="page">
-<div style="width: 1425px;" id="content"> <br />
+<p>
+Welcome! I am a tenure-track Assistant Professor at
+Xiamen University. Here is my
+<a href="Shaoyun_CV.pdf" style="text-decoration: none;">CV</a>.
+</p>
+
+
+<!-- ================================================== -->
+<!-- Navigation -->
+<!-- ================================================== -->
+
+<hr>
+
+<nav class="main-nav" aria-label="Main navigation">
+  <a href="index.html" data-section-link="research">Research</a>
+  <a href="teach.html" data-section-link="teaching">Teaching</a>
+  <a href="seminarXMU.html" data-section-link="seminar">Seminar</a>
+  <a href="talk.html" data-section-link="selected-talks" aria-current="page">Selected Talks</a>
+  <a href="mentoring.html" data-section-link="mentoring">Mentoring</a>
+  <a href="miscellany.html" data-section-link="miscellany">Miscellany</a>
+</nav>
+
+<hr>
+
+<section class="page-section" data-section="selected-talks">
+
 <h1 style="text-align: center;">Selected Talks</h1>
 
-<ol class="Selected Talks" reversed style="white-space: nowrap;">
+<ol class="Selected Talks" reversed>
 <li>Dynamical Generalizations of the Prime Number Theorem and Beyond,&nbsp  <i>Workshop on Ergodic Theory and Its Applications in Number Theory, University of Science and Technology of China</i>, Nov. 21, 2026. (Invited talk)
 <br>
 <br>
@@ -297,6 +361,9 @@
 
 <hr/>
 
-</BODY>
-</HTML>
+</section>
 
+</div>
+
+</body>
+</html>

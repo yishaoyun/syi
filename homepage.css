@@ -1,0 +1,205 @@
+/* General layout */
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 11pt;
+  color: black;
+  margin: 0;
+}
+
+#main {
+  padding: 10pt;
+  max-width: 1200px;
+}
+
+a {
+  color: #0000ee;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #999;
+  margin: 18px 0;
+}
+
+/* Personal information */
+
+.profile {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.profile-picture img {
+  border: thin solid black;
+  height: 11em;
+  width: auto;
+}
+
+.profile-info {
+  line-height: 1.35;
+}
+
+.profile-name {
+  font-size: 130%;
+  margin-bottom: 18px;
+}
+
+.profile-address {
+  margin-bottom: 18px;
+}
+
+.profile-info p {
+  margin: 0;
+}
+
+/* Main navigation */
+
+.main-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  row-gap: 12px;
+  margin: 1em 0;
+  font-size: 1.17em;
+  font-weight: bold;
+}
+
+.main-nav a {
+  padding: 0 15px;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.main-nav a:first-child {
+  padding-left: 0;
+}
+
+.main-nav a + a {
+  border-left: 1px solid #999;
+}
+
+.main-nav a[aria-current="page"] {
+  color: #333;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* Keep wider tables inside the shared content area. */
+.page-section:not([data-section="research"]) {
+  overflow-x: auto;
+}
+
+/* Research interests */
+
+.research-list {
+  list-style-type: square;
+  padding-left: 22px;
+  line-height: 1.7;
+}
+
+.research-list li {
+  margin-bottom: 10px;
+}
+
+.paper-ref {
+  display: inline-block;
+  margin-right: 6px;
+}
+
+/* Publications */
+
+.publications {
+  line-height: 1.5;
+  padding-left: 40px;
+}
+
+.publications li {
+  margin-bottom: 16px;
+}
+
+.publications a,
+.useful-links a {
+  text-decoration: none;
+}
+
+.publications a:hover,
+.useful-links a:hover,
+.main-nav a:hover {
+  text-decoration: underline;
+}
+
+/* Useful links */
+
+.useful-links {
+  padding-left: 22px;
+  line-height: 1.6;
+}
+
+.useful-links li {
+  margin-bottom: 15px;
+}
+
+.useful-links a {
+  display: inline;
+  margin: 0;
+}
+
+.useful-links li > a:not(:last-of-type) {
+  margin-right: 18px;
+}
+
+/* Internal navigation */
+
+html {
+  scroll-behavior: smooth;
+}
+
+.publications li {
+  scroll-margin-top: 15px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+
+  #main {
+    padding: 12px;
+  }
+
+  .profile {
+    gap: 12px;
+  }
+
+  .profile-picture img {
+    height: 9em;
+  }
+
+  .main-nav {
+    gap: 12px 22px;
+  }
+
+  .main-nav a {
+    padding: 0;
+  }
+
+  .main-nav a + a {
+    border-left: 0;
+  }
+
+  .publications {
+    padding-left: 30px;
+  }
+
+  .research-list {
+    padding-left: 20px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

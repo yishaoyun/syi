@@ -24,183 +24,8 @@ window.MathJax = {
   src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
 </script>
 
-<style>
-
-/* General layout */
-
-body {
-  font-family: Arial, sans-serif;
-  font-size: 11pt;
-  color: black;
-  margin: 0;
-}
-
-#main {
-  padding: 10pt;
-  max-width: 1200px;
-}
-
-a {
-  color: #0000ee;
-}
-
-hr {
-  border: 0;
-  border-top: 1px solid #999;
-  margin: 18px 0;
-}
-
-/* Personal information */
-
-.profile {
-  display: flex;
-  align-items: flex-start;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-
-.profile-picture img {
-  border: thin solid black;
-  height: 11em;
-  width: auto;
-}
-
-.profile-info {
-  line-height: 1.35;
-}
-
-.profile-name {
-  font-size: 130%;
-  margin-bottom: 18px;
-}
-
-.profile-address {
-  margin-bottom: 18px;
-}
-
-.profile-info p {
-  margin: 0;
-}
-
-/* Main navigation */
-
-.main-nav {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 12px 36px;
-  margin: 1em 0;
-  font-size: 1.17em;
-  font-weight: bold;
-}
-
-.main-nav a {
-  text-decoration: none;
-}
-
-/* Research interests */
-
-.research-list {
-  list-style-type: square;
-  padding-left: 22px;
-  line-height: 1.7;
-}
-
-.research-list li {
-  margin-bottom: 10px;
-}
-
-.paper-ref {
-  display: inline-block;
-  margin-right: 6px;
-}
-
-/* Publications */
-
-.publications {
-  line-height: 1.5;
-  padding-left: 40px;
-}
-
-.publications li {
-  margin-bottom: 16px;
-}
-
-.publications a,
-.useful-links a {
-  text-decoration: none;
-}
-
-.publications a:hover,
-.useful-links a:hover,
-.main-nav a:hover {
-  text-decoration: underline;
-}
-
-/* Useful links */
-
-.useful-links {
-  padding-left: 22px;
-  line-height: 1.6;
-}
-
-.useful-links li {
-  margin-bottom: 15px;
-}
-
-.useful-links a {
-  display: inline-block;
-  margin-right: 18px;
-  margin-bottom: 4px;
-}
-
-/* Internal navigation */
-
-html {
-  scroll-behavior: smooth;
-}
-
-.publications li {
-  scroll-margin-top: 15px;
-}
-
-/* Mobile layout */
-
-@media (max-width: 600px) {
-
-  #main {
-    padding: 12px;
-  }
-
-  .profile {
-    gap: 12px;
-  }
-
-  .profile-picture img {
-    height: 9em;
-  }
-
-  .main-nav {
-    gap: 12px 22px;
-  }
-
-  .publications {
-    padding-left: 30px;
-  }
-
-  .research-list {
-    padding-left: 20px;
-  }
-
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-}
-
-</style>
+<link rel="stylesheet" href="homepage.css">
+<script src="homepage.js" defer></script>
 </head>
 
 <body>
@@ -250,19 +75,22 @@ Xiamen University. Here is my
 
 <hr>
 
-<nav class="main-nav">
-  <a href="teach.html">Teaching</a>
-  <a href="seminarXMU.html">Seminar</a>
-  <a href="talk.html">Selected Talks</a>
-  <a href="miscellany.html">Miscellany</a>
+<nav class="main-nav" aria-label="Main navigation">
+  <a href="index.html" data-section-link="research" aria-current="page">Research</a>
+  <a href="teach.html" data-section-link="teaching">Teaching</a>
+  <a href="seminarXMU.html" data-section-link="seminar">Seminar</a>
+  <a href="talk.html" data-section-link="selected-talks">Selected Talks</a>
+  <a href="mentoring.html" data-section-link="mentoring">Mentoring</a>
+  <a href="miscellany.html" data-section-link="miscellany">Miscellany</a>
 </nav>
 
+<hr>
+
+<section class="page-section" data-section="research">
 
 <!-- ================================================== -->
 <!-- Research Interests -->
 <!-- ================================================== -->
-
-<hr>
 
 <h3>Research Interests</h3>
 
@@ -655,55 +483,9 @@ At present, we have no plans to submit this version for publication.
 
 
 
-<!-- ================================================== -->
-<!-- Useful Math Links -->
-<!-- ================================================== -->
-
 <hr>
 
-<h3>Useful Math Links</h3>
-
-<ul class="useful-links">
-
-<li>
-<a href="https://dlmf.nist.gov">DLMF</a>
-<a href="http://www.lmfdb.org/">LMFDB</a>
-<a href="http://gsp4explorer.org/gsp4org/gsp4_htdocs/index_dev.htm">GSp4.org</a>
-<a href="http://smf.compositio.nl/">Siegel Modular Forms of Degree 2 and 3</a>
-<a href="http://siegelmodularforms.org">Siegel Modular Forms Computation Pages</a>
-</li>
-
-<li>
-<a href="https://arxiv.org/list/math.NT/recent">Number Theory in arXiv</a>
-<a href="https://math.ou.edu/~kmartin/afrefs.html">Automorphic Forms Online References on Kimball Martin's Page</a>
-<a href="https://mathscinet.ams.org/mathscinet">MathSciNet</a>
-<a href="https://www.genealogy.math.ndsu.nodak.edu/index.php">Mathematics Genealogy Project</a>
-</li>
-
-<li>
-<a href="http://www.numbertheory.org/ntw/N3.html">Number Theory Conferences</a>
-<a href="https://researchseminars.org">researchseminars.org</a>
-<a href="https://researchseminars.org/seminar/IntSemAutForms">International Seminar on Automorphic Forms</a>
-<a href="https://mathweb.ucsd.edu/~kedlaya/cgi-bin/confs.cgi">Kiran S. Kedlaya's Conference Page in Arithmetic Geometry</a>
-<a href="https://mathmeetings.net">MathMeetings.net</a>
-</li>
-
-<li>
-<a href="http://automorphicformsworkshop.org/">AFW (Automorphic Forms Workshop)</a>
-<a href="https://swc-math.github.io/aws/2024/index.html">Arizona Winter School</a>
-<a href="https://www.msri.org/web/msri/scientific/programs">MSRI Programs</a>
-<a href="https://icerm.brown.edu/programs/">ICERM Programs</a>
-</li>
-
-<li>
-<a href="http://www.math.unt.edu/~richter/TORA.html">TORA (Texas-Oklahoma Representations and Automorphic forms)</a>
-<a href="https://www.math.uni-bonn.de/people/fintzen/2022MRTC/iabout.html">Midwest Representation Theory Conference</a>
-<a href="https://people.math.sc.edu/boylan/pantshome.html">PANTS (Palmetto Number Theory Series)</a>
-</li>
-
-</ul>
-
-<hr>
+</section>
 
 </div>
 

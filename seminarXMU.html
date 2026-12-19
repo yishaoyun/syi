@@ -1,29 +1,93 @@
-<HTML>
+
+<!DOCTYPE html>
+<html lang="en">
 
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Seminar - Shaoyun Yi (易少云)</title>
+
+<!-- MathJax -->
 <script>
-    MathJax = {
-      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] },
-      svg: { fontCache: 'global' }
-    }; 
-  </script>
-  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
-<title>Seminar</title>
+window.MathJax = {
+  tex: {
+    inlineMath: [['$', '$'], ['\\(', '\\)']]
+  },
+  svg: {
+    fontCache: 'global'
+  }
+};
+</script>
+
+<script id="MathJax-script" async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+</script>
+
+<link rel="stylesheet" href="homepage.css">
+<script src="homepage.js" defer></script>
 </head>
 
-<BODY BGCOLOR=#FFFFFF>
-<div id="container">
-<div id="ucb">
-<div style="width: 1425px;" id="wrapper">
-<div id="nav">
-<ul>
+<body>
 
-<div class="page_top">
-&nbsp&nbsp <a href="index.html" style="text-decoration: none"><b>Homepage</b></a>
-</div>
-<div id="page">
-<div style="width: 1425px;" id="content"> <br />
+<div id="main">
+
+<!-- ================================================== -->
+<!-- Personal Information -->
+<!-- ================================================== -->
+
+<div class="profile">
+
+  <div class="profile-picture">
+    <img src="Shaoyun.jpg" alt="Shaoyun Yi">
+  </div>
+
+  <div class="profile-info">
+
+    <div class="profile-name">
+      Shaoyun Yi
+      (<a href="https://math.xmu.edu.cn/info/1083/17409.htm"
+          style="text-decoration: none;">易少云</a>)
+    </div>
+
+    <div class="profile-address">
+      <p>Xiamen University</p>
+      <p>School of Mathematical Sciences</p>
+      <p>Xiamen, Fujian 361005, China</p>
+    </div>
+
+    <p>E-mail: yishaoyun926@xmu.edu.cn</p>
+    <p>Office: B515</p>
+
+  </div>
+</div>
+
+<p>
+Welcome! I am a tenure-track Assistant Professor at
+Xiamen University. Here is my
+<a href="Shaoyun_CV.pdf" style="text-decoration: none;">CV</a>.
+</p>
+
+
+<!-- ================================================== -->
+<!-- Navigation -->
+<!-- ================================================== -->
+
+<hr>
+
+<nav class="main-nav" aria-label="Main navigation">
+  <a href="index.html" data-section-link="research">Research</a>
+  <a href="teach.html" data-section-link="teaching">Teaching</a>
+  <a href="seminarXMU.html" data-section-link="seminar" aria-current="page">Seminar</a>
+  <a href="talk.html" data-section-link="selected-talks">Selected Talks</a>
+  <a href="mentoring.html" data-section-link="mentoring">Mentoring</a>
+  <a href="miscellany.html" data-section-link="miscellany">Miscellany</a>
+</nav>
+
+<hr>
+
+<section class="page-section" data-section="seminar">
+
 <h1 style="text-align: center;">Seminar</h1>
 
 <h2 style="text-align: center;">Year 2026</h2>
@@ -69,7 +133,7 @@
 <td></td>
 <td colspan="2"> <font size="4"><b><a href="2026WorkshopOnAFW.html" style="text-decoration: none">2026 Workshop on Automorphic Forms and Representations</a></b>
 <br>2026-12-04 &nbsp to &nbsp 2026-12-07</font></td>
-<td><font size="4"><a href="https://tianyuan.xmu.edu.cn/cn/info/1191/34115.htm" style="text-decoration: none">Abstract</font></td>
+<td><font size="4"><a href="https://tianyuan.xmu.edu.cn/cn/info/1191/34115.htm" style="text-decoration: none">Abstract</a></font></td>
 </tr><tr>
 
 <td></td>
@@ -105,7 +169,7 @@
 <td></td>
 <td colspan="2"> <font size="4"><b><a href="2025WorkshopOnAFW.html" style="text-decoration: none">2025 Workshop on Automorphic Forms and Representations</a></b>
 <br>2025-12-12 &nbsp to &nbsp 2025-12-15</font></td>
-<td><font size="4"><a href="https://tianyuan.xmu.edu.cn/cn/info/1191/31935.htm" style="text-decoration: none">Abstract</font></td>
+<td><font size="4"><a href="https://tianyuan.xmu.edu.cn/cn/info/1191/31935.htm" style="text-decoration: none">Abstract</a></font></td>
 </tr><tr>
 
 <td></td>
@@ -151,7 +215,7 @@
 <td></td>
 <td colspan="2"> <font size="4"><b><a href="2024WorkshopOnNT.html" style="text-decoration: none">2024 Workshop on Number Theory</a></b>
 <br>2024-12-06 &nbsp to &nbsp 2024-12-09</font></td>
-<td><font size="4"><a href="https://tianyuan.xmu.edu.cn/cn/info/1191/31055.htm" style="text-decoration: none">Abstract</font></td>
+<td><font size="4"><a href="https://tianyuan.xmu.edu.cn/cn/info/1191/31055.htm" style="text-decoration: none">Abstract</a></font></td>
 </tr><tr>
 
 <td></td>
@@ -231,7 +295,7 @@
 <td></td>
 <td colspan="2"> <font size="4"><b><a href="2023WorkshopOnNTandRT.html" style="text-decoration: none">2023 Workshop on Number Theory and Representation Theory</a></b>
 <br>2023-12-08 &nbsp to &nbsp 2023-12-11</font></td>
-<td><font size="4"><a href="https://tianyuan.xmu.edu.cn/cn/info/1191/31035.htm" style="text-decoration: none">Abstract</font></td>
+<td><font size="4"><a href="https://tianyuan.xmu.edu.cn/cn/info/1191/31035.htm" style="text-decoration: none">Abstract</a></font></td>
 </tr><tr>
 
 <td></td>
@@ -259,7 +323,9 @@ When I was a graduate student at OU, I've organized or co-organized the followin
 
 <hr/>
 
+</section>
 
-</BODY>
-</HTML>
+</div>
 
+</body>
+</html>
